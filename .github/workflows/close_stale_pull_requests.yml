@@ -8,7 +8,6 @@ on:
 
 jobs:
   close-stale-pull-requests:
-    if: github.repository_owner == 'openvinotoolkit'
     permissions:
       pull-requests: write
     runs-on: ubuntu-latest
